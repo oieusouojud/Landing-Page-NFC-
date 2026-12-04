@@ -23,7 +23,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--yellow);outline-off
 .wrap{padding:0 clamp(18px,3vw,44px)}
 /* hero */
 .hero{position:relative;height:84.87vw;overflow:hidden}
-.hero .labels{position:absolute;left:clamp(18px,3vw,44px);top:12%;display:flex;flex-direction:column;gap:clamp(40px,7vw,100px);z-index:2}
+.hero .labels{position:absolute;left:clamp(18px,3vw,44px);top:12%;display:flex;flex-direction:column;gap:clamp(12px,1.8vw,26px);z-index:2}
 .hero .labels b{font-weight:500;font-size:10px}
 .carbox{position:absolute;left:0;width:100%;aspect-ratio:1500/1213;top:calc(100% - 84.87vw)}.hero img{position:absolute;inset:0;width:100%;height:100%}.musga{position:absolute;left:clamp(18px,3vw,44px);top:71.5%;font-weight:500;font-size:10px;letter-spacing:.04em;line-height:1.6}
 .hero h1{position:absolute;left:-9999px}
@@ -32,7 +32,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--yellow);outline-off
 .launch .face{justify-self:center;width:min(24vw,330px)}
 .count{max-width:560px;padding-right:clamp(18px,3vw,44px)}
 .count .tiny{margin:0 0 18px}
-.clock{display:flex;align-items:baseline;font-size:clamp(44px,8vw,112px);line-height:1;font-weight:400;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.clock{display:flex;align-items:baseline;font-size:clamp(40px,6.4vw,92px);line-height:1;font-weight:400;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
 .clock{margin-bottom:22px}.clock .u{display:flex;flex-direction:column;align-items:center}.clock small{font-size:9px;font-weight:400;letter-spacing:.04em;line-height:1;margin-top:10px}.clock i{font-style:normal}
 .btn{display:flex;justify-content:space-between;align-items:center;width:100%;background:var(--red);color:#fff;padding:16px 18px;font-size:12px;font-weight:600;letter-spacing:.06em;border:0;cursor:pointer;transition:background .15s,color .15s}
 .btn:hover{background:var(--ink);color:var(--paper)}
@@ -71,7 +71,8 @@ h2{font-family:var(--mono);font-weight:500;font-size:clamp(24px,3.4vw,46px);line
 .play svg{width:16px;height:16px;fill:#000}
 .track b{display:block;font-size:13px;font-weight:600}
 .prog{touch-action:none;cursor:pointer;flex:1;height:1px;background:#000;position:relative;min-width:60px}
-.prog::before{content:"";position:absolute;inset:-14px 0}.prog i{pointer-events:none;position:absolute;left:0;top:-7px;width:15px;height:15px;margin-left:-7px;background:#000;clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+.prog::before{content:"";position:absolute;inset:-14px 0}.player.playing .prog i{background:var(--yellow)}
+.prog i{pointer-events:none;position:absolute;left:0;top:-7px;width:15px;height:15px;margin-left:-7px;background:#000;clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
 .player[hidden]{display:none}
 .player.dock,.player.undocking{position:fixed;left:0;right:0;bottom:0;z-index:25;padding-bottom:calc(16px + env(safe-area-inset-bottom,0px));box-shadow:0 -1px 0 #000}
 .player.dock{animation:dockin .5s cubic-bezier(.22,1,.36,1) both}
@@ -100,7 +101,7 @@ footer{background:var(--dark);color:#f2efe8}
 .end{height:clamp(300px,42vw,620px);overflow:hidden;position:relative;background:linear-gradient(var(--red) 0 12%,var(--paper) 12% 62%,var(--red) 62% 100%)}
 .end img{position:absolute;left:50%;transform:translateX(-55%);top:3%;width:min(80vw,750px);max-width:none}
 @media(max-width:760px){
-.hero{height:calc(100svh - 52px - env(safe-area-inset-top,0px));min-height:84.87vw}.carbox{top:calc(100% - 84.87vw - 6vw)}.musga{top:calc(71.5% + 6vw)}.hero .labels{top:max(-10vw,calc(10px + 90.87vw - max(100svh - 52px - env(safe-area-inset-top,0px),84.87vw)));gap:34px}
+.hero{height:calc(100svh - 52px - env(safe-area-inset-top,0px));min-height:84.87vw}.carbox{top:calc(100% - 84.87vw - 6vw)}.musga{top:calc(71.5% + 6vw)}.hero .labels{top:max(-10vw,calc(10px + 90.87vw - max(100svh - 52px - env(safe-area-inset-top,0px),84.87vw)));gap:12px}
 .launch{grid-template-columns:.55fr 1.6fr;gap:14px;padding:88px 0 130px clamp(18px,3vw,44px)}.launch .face{width:100%;max-width:88px}.count{padding-right:clamp(18px,3vw,44px)}.clock{font-size:9.2vw}.clock small{font-size:7px}.btn{padding:12px;font-size:10px}.count .tiny{font-size:9px}
 .about{grid-template-columns:1fr;gap:28px}.about img{order:-1;width:calc(100% + 2*clamp(18px,3vw,44px));max-width:none;margin:0 calc(-1*clamp(18px,3vw,44px))}.about .r{text-align:left}.about .r p{margin-left:0}.about p,.who p{font-size:13px;line-height:1.65;max-width:none}.about h2{font-size:32px;margin-bottom:12px}
 .who{grid-template-columns:minmax(0,1fr);gap:24px}.who .side{order:-2;font-size:10px;align-self:auto}.who .side div{margin-bottom:6px}.who img{order:-1;max-width:none;width:min(58vw,290px);justify-self:center;margin-right:0}.who h2{font-size:32px;margin-bottom:12px}.who h3{font-size:14px;padding-bottom:14px;margin-bottom:14px}.who .cols{grid-template-columns:1fr;gap:16px;margin-top:0}.who .cols p{font-size:13px}
@@ -127,7 +128,7 @@ footer{background:var(--dark);color:#f2efe8}
     <p class="tiny">EM BREVE</p>
     <p class="tiny">ACOMPANHE O INÍCIO</p>
     <div class="clock" role="timer" aria-live="off"><div class="u"><span id="h">00</span><small>HORAS</small></div><i>:</i><div class="u"><span id="m">00</span><small>MINUTOS</small></div><i>:</i><div class="u"><span id="s">00</span><small>SEGUNDOS</small></div></div>
-    <a class="btn" href="#" id="presave">PRÉ-SAVE <span aria-hidden="true">↗</span></a>
+    <a class="btn" href="#" id="presave">PRÉ-SAVE (EM BREVE) <span aria-hidden="true">↗</span></a>
     <hr>
     <p class="tiny">UM NOVO SOM. UM NOVO PONTO DE PARTIDA.</p>
   </div>
@@ -194,7 +195,7 @@ footer{background:var(--dark);color:#f2efe8}
 
 <script>
 // Defina aqui a data/hora do lançamento e o link do pré-save
-var TARGET = new Date('2026-12-31T20:00:00-03:00');
+var TARGET = new Date('2027-01-20T00:00:00-03:00');
 var PRESAVE_URL = '#';
 document.getElementById('presave').href = PRESAVE_URL;
 function p(n){return String(n).padStart(2,'0')}
@@ -211,8 +212,8 @@ var PLAY='<path d="M3 1l12 7-12 7z"/>',PAUSE='<path d="M3 1h4v14H3zM9 1h4v14H9z"
 btn.addEventListener('click',function(){
  if(!aud.getAttribute('src')){aud.src=AUDIO_SRC;st.textContent='CARREGANDO'}
  if(aud.paused){var r=aud.play();if(r&&r.catch)r.catch(function(){st.textContent='ÁUDIO INDISPONÍVEL'})}else aud.pause()});
-aud.addEventListener('play',function(){started=true;ico.innerHTML=PAUSE;btn.setAttribute('aria-label','Pausar');st.textContent='TOCANDO'});
-aud.addEventListener('pause',function(){ico.innerHTML=PLAY;btn.setAttribute('aria-label','Tocar');if(!aud.ended)st.textContent='PAUSADO'});
+aud.addEventListener('play',function(){started=true;pl.classList.add('playing');ico.innerHTML=PAUSE;btn.setAttribute('aria-label','Pausar');st.textContent='TOCANDO'});
+aud.addEventListener('pause',function(){pl.classList.remove('playing');ico.innerHTML=PLAY;btn.setAttribute('aria-label','Tocar');if(!aud.ended)st.textContent='PAUSADO'});
 aud.addEventListener('ended',function(){st.textContent='FIM';dot.style.left='0%';cur.textContent='00:00'});
 aud.addEventListener('loadedmetadata',function(){if(isFinite(aud.duration)){dur.textContent=mmss(aud.duration);if(pend!==null){aud.currentTime=pend*aud.duration;cur.textContent=mmss(pend*aud.duration);pend=null}}});
 aud.addEventListener('timeupdate',function(){if(drag)return;cur.textContent=mmss(aud.currentTime);if(aud.duration)dot.style.left=(aud.currentTime/aud.duration*100)+'%'});
